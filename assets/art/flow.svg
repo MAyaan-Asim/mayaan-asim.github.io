@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" fill="none" stroke="#799bb1" stroke-width="1.2" preserveAspectRatio="xMidYMid slice">
+ <defs><path id="flow" d="M-20 245 Q72 179 173 122 T400 38 C516 38 555 120 799 94"/></defs>
+ <g opacity=".54"><use href="#flow"/><use href="#flow" y="-20"/><use href="#flow" y="-40"/><use href="#flow" y="-60"/><use href="#flow" y="-80"/><use href="#flow" y="20"/><use href="#flow" y="40"/></g>
+ <path stroke-dasharray="5 5" d="M-10 420Q391 360 778 200M-20 396Q471 337 795 168"/>
+</svg>
